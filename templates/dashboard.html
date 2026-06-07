@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-4">
+
+    <h2>Dashboard</h2>
+
+    <hr>
+
+    <h4>Welcome {{ username }}</h4>
+
+    <p>You are successfully logged in.</p>
+
+    <a href="/auth/logout" class="btn btn-danger">
+        Logout
+    </a>
+
+</div>
+
+{% endblock %}
